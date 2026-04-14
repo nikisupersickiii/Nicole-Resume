@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denise Nicole Vargas | Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4f4f4;
+      --panel: #ffffff;
+      --sidebar: #e5e5e5;
+      --text: #222222;
+      --muted: #666666;
+      --rule: #cfcfcf;
+      --accent: #8a5a44;
+      --shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: linear-gradient(180deg, #efefef 0%, #f8f8f8 100%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 18px;
+    }
+
+    .resume {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: var(--panel);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      background: #d9d9d9;
+      text-align: center;
+      padding: 44px 24px 34px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      margin: 10px 0 0;
+      font-size: 1.08rem;
+      color: #333333;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+    }
+
+    .sidebar {
+      background: var(--sidebar);
+      padding: 34px 26px;
+    }
+
+    .main {
+      padding: 34px 32px;
+    }
+
+    .section {
+      margin-bottom: 34px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.7rem;
+      margin: 0 0 14px;
+      letter-spacing: 0.5px;
+    }
+
+    .sidebar .section-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .rule {
+      height: 6px;
+      background: var(--rule);
+      border-radius: 999px;
+      margin: 18px 0 24px;
+    }
+
+    .sidebar .rule {
+      height: 2px;
+      margin: 14px 0 24px;
+      background: #b8b8b8;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+
+    .icon {
+      font-size: 1.25rem;
+      line-height: 1;
+      width: 22px;
+      margin-top: 3px;
+    }
+
+    .contact-item a {
+      color: inherit;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .edu-block,
+    .job {
+      margin-bottom: 28px;
+    }
+
+    .edu-block:last-child,
+    .job:last-child {
+      margin-bottom: 0;
+    }
+
+    .label {
+      font-weight: 700;
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+    }
+
+    .subtle {
+      color: var(--muted);
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: baseline;
+      flex-wrap: wrap;
+      margin-bottom: 2px;
+    }
+
+    .job-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .job-dates {
+      color: var(--muted);
+      font-style: italic;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .org {
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+
+    .about {
+      font-size: 1.03rem;
+    }
+
+    ul {
+      margin: 10px 0 0 1.2rem;
+      padding: 0;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(220px, 1fr));
+      gap: 24px 34px;
+    }
+
+    .skills-group h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+
+    .skills-group ul {
+      margin-top: 6px;
+    }
+
+    @media (max-width: 860px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar,
+      .main {
+        padding: 28px 22px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .resume {
+        box-shadow: none;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="hero">
+      <h1>Denise Nicole Vargas</h1>
+      <p>Electrical Engineering Student</p>
+    </header>
+
+    <section class="content">
+      <aside class="sidebar">
+        <section class="section">
+          <h2 class="section-title">Contact</h2>
+          <div class="rule"></div>
+          <div class="contact-item"><span class="icon">📞</span><span>(562) 372 - 2869</span></div>
+          <div class="contact-item"><span class="icon">📍</span><span>Paramount, CA 90723</span></div>
+          <div class="contact-item"><span class="icon">✉️</span><a href="mailto:nv8498160@gmail.com">nv8498160@gmail.com</a></div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-title">Education</h2>
+          <div class="rule"></div>
+
+          <div class="edu-block">
+            <div class="label">High School Diploma</div>
+            <div>2021 – 2025</div>
+            <div class="highlight">Salutatorian</div>
+            <div>Odyssey STEM Academy,<br>Lakewood, CA</div>
+          </div>
+
+          <div class="edu-block">
+            <div class="label">Electrical Engineering Student</div>
+            <div>2025 – 2029</div>
+            <div>California State University,<br>Long Beach, CA</div>
+          </div>
+        </section>
+      </aside>
+
+      <div class="main">
+        <section class="section">
+          <h2 class="section-title">About Me</h2>
+          <p class="about">
+            First-year Pre-Electrical Engineering student with a strong and competitive academic background and leadership experience. Equipped with programming and problem-solving skills and dedication to continuous learning and teamwork. Seeking opportunities to apply technical and electrical engineering knowledge in real-world settings to make a difference.
+          </p>
+        </section>
+
+        <div class="rule"></div>
+
+        <section class="section">
+          <h2 class="section-title">Past Experience</h2>
+
+          <article class="job">
+            <div class="job-header">
+              <h3 class="job-title">Treasurer &amp; Vice President</h3>
+              <div class="job-dates">Aug 2023 – Jun 2025</div>
+            </div>
+            <div class="org">Odyssey STEM Academy Associated Student Body</div>
+            <ul>
+              <li>Managed funds and budgets, ensuring 100% accuracy in financial reporting.</li>
+              <li>Organized large campus-wide events requiring strict timelines and efficient multitasking.</li>
+              <li>Worked closely with the administration and students to resolve conflicts and improve the school atmosphere.</li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job-header">
+              <h3 class="job-title">Active Member</h3>
+              <div class="job-dates">Aug 2024 – Jun 2025</div>
+            </div>
+            <div class="org">Odyssey STEM Academy Senior Committee</div>
+            <ul>
+              <li>Executed school-wide initiatives, focusing on creating a positive environment for all students.</li>
+              <li>Helped organize supplies and materials for various events, ensuring resources were used efficiently.</li>
+            </ul>
+          </article>
+        </section>
+
+        <div class="rule"></div>
+
+        <section class="section">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skills-group">
+              <h3>Programming Proficiency</h3>
+              <ul>
+                <li>C++</li>
+                <li>Java</li>
+                <li>Python</li>
+              </ul>
+
+              <h3>Academic Strengths</h3>
+              <ul>
+                <li>Calculus</li>
+                <li>Public Speaking</li>
+              </ul>
+            </div>
+
+            <div class="skills-group">
+              <h3>Soft Skills</h3>
+              <ul>
+                <li>Leadership</li>
+                <li>Conflict Resolution</li>
+                <li>Time Management</li>
+                <li>Active Listening</li>
+              </ul>
+
+              <h3>Languages</h3>
+              <ul>
+                <li>English</li>
+                <li>Spanish</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
